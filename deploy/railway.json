@@ -1,0 +1,11 @@
+{
+  "projectId": "7f869d8b-d10a-4ebc-91b6-9fc192a08c81",
+  "environmentId": "8ba14fe8-e86b-450c-9628-8115dfc0c824",
+  "serviceId": "af075073-e3cc-4343-b89f-fd582a9c296d",
+  "volumeId": "769a6efe-58cd-454c-8fa7-6b1c11ba2096",
+  "url": "https://folio-production-42191bae.up.railway.app",
+  "image": "node:24-alpine",
+  "startCommand": "node -e \"eval(Buffer.from(process.env.FOLIO_BOOTSTRAP,'base64').toString())\"",
+  "healthcheckPath": "/api/health",
+  "volumeMount": "/data"
+}
